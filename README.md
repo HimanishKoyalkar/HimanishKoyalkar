@@ -69,9 +69,9 @@
 
 ## 🏆 Certifications
 
-- 🧠 [PL-300: Power BI Data Analyst Associate](https://www.credly.com/badges/xxx)  
-- 💻 [Databricks Certified Data Engineer Associate](https://credentials.databricks.com/xxx)
-- ☁️ [Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/...)
+- 🧠 [PL-300: Power BI Data Analyst Associate](https://learn.microsoft.com/api/credentials/share/en-us/HimanishKoyalkar-5447/C8B5DB458B1D309B?sharingId=FF80493DEE9DA848)  
+- 💻 [Databricks Certified Data Engineer Associate](https://credentials.databricks.com/2945f5b7-3445-42fb-9f68-564e096bc740#acc.l1FOSHoi)
+- ☁️ [Microsoft Certified: Azure Data Fundamentals (DP-900)](https://learn.microsoft.com/api/credentials/share/en-us/HimanishKoyalkar-5447/FB1B8CCE53525161?sharingId=FF80493DEE9DA848)
 
 ---
 
