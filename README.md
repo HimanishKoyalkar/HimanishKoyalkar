@@ -22,13 +22,6 @@ My focus is on building reliable data pipelines, understanding system design tra
 
 These are areas of active learning and development, not a claim of production experience in every technology.
 
-## Selected projects
-
-| Project | Description |
-| --- | --- |
-| [Forever](https://github.com/HimanishKoyalkar/Forever) | Full-stack e-commerce application using React, Node.js, Express and MongoDB. |
-| [Weather App (Django)](https://github.com/HimanishKoyalkar/the_weather_env) | Earlier Python/Django project integrating a weather API. |
-
 ## Certifications
 
 - [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/api/credentials/share/en-us/HimanishKoyalkar-5447/C8B5DB458B1D309B?sharingId=FF80493DEE9DA848)
